@@ -28,4 +28,4 @@ def setup_app_settings(tmp_path):
 
 @pytest.fixture
 def math_mcp_server_path() -> Path:
-    return Path(__file__).resolve().parent / "data" / "mcp_server_impl" / "math.py"
+    return Path(__file__).resolve().parent / "data" / "mcp_server_impl" / "math_server.py"
